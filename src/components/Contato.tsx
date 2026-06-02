@@ -17,7 +17,7 @@ import {
   AlertCircle,
 } from "lucide-react";
 import { ProjectsCarousel } from "./ProjectsCarousel";
-import { submitContactForm } from "@/lib/api/contact.functions";
+import useWeb3Forms from "@web3forms/react";
 
 // ---------------------------------------------------------------------------
 // Validation schema
@@ -196,19 +196,22 @@ export function Contato() {
     },
   });
 
-  const onSubmit = async (values: ContatoFormValues) => {
-    setError(null);
-    try {
-      await submitContactForm({ data: values });
+  const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || "YOUR_ACCESS_KEY_HERE";
+
+  const { submit: onSubmit } = useWeb3Forms({
+    access_key: accessKey,
+    settings: {
+      from_name: "Pher Mobile",
+      subject: "Novo contato - Pher Mobile",
+    },
+    onSuccess: () => {
       setSent(true);
       reset();
-    } catch (err) {
-      const errorMessage =
-        err instanceof Error ? err.message : "An error occurred while sending your message";
-      setError(errorMessage);
-      console.error("Contact form error:", err);
-    }
-  };
+    },
+    onError: (msg: string) => {
+      setError(msg);
+    },
+  });
 
   return (
     <>
