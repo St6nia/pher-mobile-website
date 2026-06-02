@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
@@ -31,6 +31,7 @@ const contatoSchema = z.object({
   projectType: z.string().min(1, "Selecione o tipo de projeto"),
   budget: z.string().min(1, "Selecione uma faixa de orçamento"),
   message: z.string().min(10, "Conte um pouco mais sobre o projeto"),
+  order: z.string().optional(),
 });
 
 type ContatoFormValues = z.infer<typeof contatoSchema>;
@@ -183,6 +184,7 @@ export function Contato() {
     handleSubmit,
     formState: { errors, isSubmitting },
     reset,
+    setValue,
   } = useForm<ContatoFormValues>({
     resolver: zodResolver(contatoSchema),
     defaultValues: {
@@ -193,10 +195,21 @@ export function Contato() {
       projectType: "",
       budget: "",
       message: "",
+      order: "",
     },
   });
 
   const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || "YOUR_ACCESS_KEY_HERE";
+
+  const orderNumber = (() => {
+    const date = new Date().toISOString().slice(0, 10).replace(/-/g, "");
+    const rand = Math.random().toString(36).substring(2, 5).toUpperCase();
+    return `${date}-${rand}`;
+  })();
+
+  useEffect(() => {
+    setValue("order", `#${orderNumber}`);
+  }, [setValue, orderNumber]);
 
   const { submit: onSubmit } = useWeb3Forms({
     access_key: accessKey,
@@ -331,6 +344,7 @@ export function Contato() {
                   noValidate
                   className="mt-10 grid grid-cols-1 gap-x-10 gap-y-8 sm:grid-cols-2"
                 >
+                  <input type="hidden" {...register("order")} />
                   <FieldShell label="Nome" error={errors.name?.message}>
                     <input
                       type="text"
