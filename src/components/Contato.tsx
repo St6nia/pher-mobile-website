@@ -60,30 +60,30 @@ const channels = [
   {
     icon: MessageCircle,
     label: "WhatsApp",
-    value: "+55 11 9XXXX-XXXX",
+    value: "+55 11 94056-7627",
     note: "Resposta em horário comercial",
-    href: "https://wa.me/5511999999999?text=Ol%C3%A1%2C%20gostaria%20de%20conversar%20sobre%20um%20projeto.",
+    href: "https://api.whatsapp.com/send/?phone=5511940567627&text&type=phone_number&app_absent=0",
   },
   {
     icon: Mail,
     label: "E-mail",
-    value: "contato@phermobile.com.br",
+    value: "comercial@phermobile.com.br",
     note: "Retornamos em até 24h",
-    href: "mailto:contato@phermobile.com.br",
+    href: "mailto:comercial@phermobile.com.br",
   },
   {
     icon: Phone,
     label: "Telefone",
-    value: "+55 11 4XXX-XXXX",
+    value: "+55 11 2571-4400",
     note: "Seg a Sex · 9h às 18h",
-    href: "tel:+551133333333",
+    href: "tel:+551125714400",
   },
   {
     icon: MapPin,
     label: "Showroom",
-    value: "São Paulo – SP",
+    value: "Itaquaquecetuba – SP",
     note: "Atendimento com agendamento",
-    href: "#",
+    href: "https://maps.app.goo.gl/yNCDhRYPKPtks3HBA",
   },
 ];
 
