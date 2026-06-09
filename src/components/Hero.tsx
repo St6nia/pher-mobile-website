@@ -49,9 +49,7 @@ export function Hero() {
           </h1>
 
           <p className="mt-6 max-w-xl font-sans text-base font-medium text-brand-haze sm:text-lg">
-            Do projeto à realização, seu ambiente começa aqui. Cuidamos da obra, iluminação,
-            climatização e mobiliário sob medida — entregando um espaço pronto para receber a sua
-            equipe.
+            Do projeto à realização, seu ambiente começa aqui.
           </p>
 
           <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
@@ -73,8 +71,8 @@ export function Hero() {
           {/* Quick credibility row */}
           <dl className="mt-14 grid max-w-lg grid-cols-3 gap-6 border-t border-border/60 pt-6">
             {[
-              { value: "+120", label: "Projetos entregues" },
-              { value: "15 anos", label: "De experiência" },
+              { value: "+100", label: "Projetos entregues" },
+              { value: "8 anos", label: "De experiência" },
               { value: "100%", label: "Sob medida" },
             ].map((stat) => (
               <div key={stat.label}>
