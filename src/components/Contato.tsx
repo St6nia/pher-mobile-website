@@ -454,7 +454,7 @@ export function Contato() {
                     <button
                       type="submit"
                       disabled={isSubmitting}
-                      className="group inline-flex items-center justify-center gap-2 rounded-md bg-brand-cyan px-7 py-3.5 font-display text-sm font-semibold text-brand-bone transition-colors hover:bg-brand-cyan-deep hover:text-foreground disabled:opacity-60"
+                      className="group inline-flex items-center justify-center gap-2 rounded-md bg-brand-cyan px-7 py-3.5 font-display text-sm font-semibold text-brand-ink transition-colors hover:bg-brand-cyan-deep hover:text-foreground disabled:opacity-60"
                     >
                       {isSubmitting ? "Enviando…" : "Enviar mensagem"}
                       <ArrowRight

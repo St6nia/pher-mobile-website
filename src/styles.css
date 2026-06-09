@@ -47,8 +47,8 @@
   /* Warm editorial palette — taupe background, muted steel accent */
   --brand-ink: oklch(0.14 0.008 55); /* warm dark taupe ~#191512 */
   --brand-charcoal: oklch(0.19 0.006 55); /* warm raised surface ~#2B2724 */
-  --brand-cyan: oklch(0.4 0.03 240); /* muted steel blue ~#3c6274 */
-  --brand-cyan-deep: oklch(0.33 0.025 240); /* deeper accent for hover ~#2C4A58 */
+  --brand-cyan: oklch(0.64 0.072 225); /* soft sky blue ~#67aaca */
+  --brand-cyan-deep: oklch(0.52 0.065 220); /* deeper accent for hover ~#4F8DA8 */
   --brand-bone: oklch(0.87 0 0); /* neutral light gray ~#dcdcdc */
   --brand-haze: oklch(0.62 0.005 55); /* warm muted text ~#928E89 */
 
@@ -59,9 +59,9 @@
   --muted: oklch(0.21 0.006 55);
   --muted-foreground: var(--brand-haze);
   --primary: var(--brand-cyan);
-  --primary-foreground: var(--brand-bone);
+  --primary-foreground: var(--brand-ink);
   --accent: var(--brand-cyan);
-  --accent-foreground: var(--brand-bone);
+  --accent-foreground: var(--brand-ink);
   --border: oklch(1 0 0 / 8%);
   --ring: var(--brand-cyan);
 }

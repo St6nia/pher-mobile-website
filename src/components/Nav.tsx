@@ -30,7 +30,7 @@ export function Nav() {
       <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8 lg:px-12">
         {/* TODO: replace with real logo from /design/assets/logo.* */}
         <Link to="/" className="flex items-center gap-2 group">
-          <span className="grid h-8 w-8 place-items-center rounded-sm bg-brand-cyan text-brand-bone font-display font-bold">
+          <span className="grid h-8 w-8 place-items-center rounded-sm bg-brand-cyan text-brand-ink font-display font-bold">
             P
           </span>
           <span className="font-display text-lg font-bold tracking-tight text-foreground">
@@ -52,7 +52,7 @@ export function Nav() {
 
         <Link
           to="/contato"
-          className="inline-flex items-center rounded-md bg-brand-cyan px-4 py-2.5 text-sm font-semibold text-brand-bone transition-colors hover:bg-brand-cyan-deep hover:text-foreground"
+          className="inline-flex items-center rounded-md bg-brand-cyan px-4 py-2.5 text-sm font-semibold text-brand-ink transition-colors hover:bg-brand-cyan-deep hover:text-foreground"
         >
           Solicitar orçamento
         </Link>

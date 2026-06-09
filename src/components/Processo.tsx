@@ -141,7 +141,7 @@ export function Processo() {
           </p>
           <Link
             to="/contato"
-            className="inline-flex items-center gap-3 bg-brand-cyan text-brand-bone px-6 py-3.5 text-sm font-medium tracking-wide hover:bg-brand-cyan/90 transition-colors rounded-[4px] shrink-0"
+            className="inline-flex items-center gap-3 bg-brand-cyan text-brand-ink px-6 py-3.5 text-sm font-medium tracking-wide hover:bg-brand-cyan/90 transition-colors rounded-[4px] shrink-0"
           >
             Solicitar orçamento
             <span aria-hidden>→</span>
