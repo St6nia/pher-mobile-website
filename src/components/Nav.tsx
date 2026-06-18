@@ -23,7 +23,7 @@ export function Nav() {
       className={[
         "fixed inset-x-0 top-0 z-50 transition-all duration-300",
         scrolled
-          ? "bg-background/75 backdrop-blur-md border-b border-border"
+          ? "bg-background/55 backdrop-blur-lg border-b border-border/30"
           : "bg-transparent border-b border-transparent",
       ].join(" ")}
     >
