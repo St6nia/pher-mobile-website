@@ -1,3 +1,4 @@
+/* eslint-disable prettier/prettier */
 import { motion } from "framer-motion";
 import { useState, useEffect } from "react";
 import { useForm } from "react-hook-form";
