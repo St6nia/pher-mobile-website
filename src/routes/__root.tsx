@@ -10,6 +10,7 @@ import {
 import { type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
+import { Grainient } from "@/components/Grainient";
 function NotFoundComponent() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
@@ -124,8 +125,25 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
-      {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <Outlet />
+      <div className="fixed inset-0 z-0 pointer-events-none">
+        <Grainient
+          color1="#191512"
+          color2="#2c4450"
+          color3="#3c6274"
+          grainAmount={0.05}
+          grainAnimated={false}
+          contrast={1.1}
+          saturation={0.6}
+          timeSpeed={0.1}
+          zoom={1.0}
+          blendSoftness={0.2}
+          rotationAmount={100}
+          noiseScale={1.5}
+        />
+      </div>
+      <div className="relative z-10">
+        <Outlet />
+      </div>
     </QueryClientProvider>
   );
 }
