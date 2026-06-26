@@ -14,7 +14,7 @@ export function Hero() {
   return (
     <section
       ref={ref}
-      className="relative isolate min-h-screen w-full overflow-hidden bg-brand-ink"
+      className="relative isolate min-h-screen w-full overflow-hidden bg-brand-ink/80"
     >
       {/* Background image with parallax */}
       <motion.div style={{ y: imageY, scale: imageScale }} className="absolute inset-0 -z-10">
@@ -28,8 +28,8 @@ export function Hero() {
       </motion.div>
 
       {/* Layered scrims — keep text dominant over photography */}
-      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-brand-ink via-brand-ink/85 to-brand-ink/30" />
-      <div className="absolute inset-0 -z-10 bg-gradient-to-t from-brand-ink via-transparent to-brand-ink/60" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-brand-ink/90 via-brand-ink/70 to-brand-ink/20" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-t from-brand-ink/90 via-transparent to-brand-ink/50" />
 
       <div className="relative mx-auto flex min-h-screen max-w-7xl flex-col justify-end px-5 pb-20 pt-32 sm:px-8 sm:pb-24 lg:px-12 lg:pb-32 lg:pt-40">
         <motion.div
