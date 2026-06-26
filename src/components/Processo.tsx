@@ -38,7 +38,7 @@ export function Processo() {
   return (
     <section
       id="processo"
-      className="bg-brand-ink/80 text-brand-bone py-24 sm:py-32 lg:py-40 border-t border-brand-bone/10"
+      className="text-brand-bone py-24 sm:py-32 lg:py-40 border-t border-brand-bone/10"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <motion.div
@@ -94,7 +94,7 @@ export function Processo() {
 
                 {/* Icon node — center on desktop */}
                 <div className="hidden lg:flex lg:col-span-6 lg:order-2 items-center justify-center relative">
-                  <div className="relative z-10 bg-brand-ink/80 border border-brand-bone/20 p-4 backdrop-blur-sm">
+                  <div className="relative z-10 bg-transparent border border-brand-bone/20 p-4 backdrop-blur-sm">
                     <Icon size={22} className="text-brand-cyan" strokeWidth={1.5} />
                   </div>
                 </div>

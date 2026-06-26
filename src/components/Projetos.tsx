@@ -8,7 +8,7 @@ export function Projetos() {
   return (
     <section
       id="projetos"
-      className="bg-brand-ink/80 text-brand-bone py-24 sm:py-32 lg:py-40 overflow-hidden"
+      className="text-brand-bone py-24 sm:py-32 lg:py-40 overflow-hidden"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <motion.div
