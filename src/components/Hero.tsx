@@ -14,10 +14,10 @@ export function Hero() {
   return (
     <section
       ref={ref}
-      className="relative isolate min-h-screen w-full overflow-hidden"
+      className="relative isolate min-h-screen w-full overflow-hidden bg-brand-ink/80"
     >
       {/* Background image with parallax */}
-      <motion.div style={{ y: imageY, scale: imageScale }} className="absolute inset-0 -z-10 opacity-85">
+      <motion.div style={{ y: imageY, scale: imageScale }} className="absolute inset-0 -z-10">
         <img
           src={heroImage}
           alt="Escritório corporativo entregue pela Pher Mobile, com mesas comunitárias de madeira e iluminação linear suspensa"

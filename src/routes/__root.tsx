@@ -141,7 +141,7 @@ function RootComponent() {
           noiseScale={1.5}
         />
       </div>
-      <div className="relative z-10 bg-background/70">
+      <div className="relative z-10">
         <Outlet />
       </div>
     </QueryClientProvider>

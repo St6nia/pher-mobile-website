@@ -232,7 +232,7 @@ export function Contato() {
       {/* ----------------------------------------------------------------- */}
       {/* Hero                                                              */}
       {/* ----------------------------------------------------------------- */}
-      <section className="relative isolate overflow-hidden pb-24 pt-40 sm:pb-32 sm:pt-48 lg:pb-40 lg:pt-56">
+      <section className="relative isolate overflow-hidden bg-brand-ink/80 pb-24 pt-40 sm:pb-32 sm:pt-48 lg:pb-40 lg:pt-56">
         <div className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-px bg-gradient-to-r from-transparent via-brand-bone/20 to-transparent" />
 
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
@@ -270,7 +270,7 @@ export function Contato() {
       {/* ----------------------------------------------------------------- */}
       {/* Form + Channels                                                   */}
       {/* ----------------------------------------------------------------- */}
-      <section className="pb-24 sm:pb-32 lg:pb-40">
+      <section className="bg-brand-ink/80 pb-24 sm:pb-32 lg:pb-40">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <div className="grid grid-cols-1 gap-16 lg:grid-cols-12 lg:gap-20">
             {/* ---- Form ---- */}
@@ -539,7 +539,7 @@ export function Contato() {
       {/* ----------------------------------------------------------------- */}
       {/* FAQ                                                               */}
       {/* ----------------------------------------------------------------- */}
-      <section className="py-24 sm:py-32 lg:py-40 border-t border-brand-bone/10">
+      <section className="bg-brand-ink/80 py-24 sm:py-32 lg:py-40 border-t border-brand-bone/10">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-16">
             <motion.div
