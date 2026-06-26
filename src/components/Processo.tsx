@@ -58,7 +58,7 @@ export function Processo() {
           </div>
           <div className="lg:col-span-5 lg:pt-4">
             <p className="text-base sm:text-lg text-brand-bone/70 leading-relaxed">
-              Um método refinado em mais de 15 anos para transformar seu projeto em realidade — com
+              Um método refinado em mais de 8 anos para transformar seu projeto em realidade — com
               previsibilidade de prazo, orçamento e qualidade.
             </p>
           </div>

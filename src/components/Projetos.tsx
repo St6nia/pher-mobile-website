@@ -41,7 +41,7 @@ export function Projetos() {
 
             <div className="mt-10">
               <Link
-                to="/contato"
+                to="/galeria"
                 className="text-sm font-medium uppercase tracking-[0.15em] text-brand-bone hover:text-brand-cyan transition-colors border-b border-brand-bone/30 hover:border-brand-cyan pb-1"
               >
                 Ver portfólio →
