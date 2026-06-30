@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "@tanstack/react-router";
+import logoImg from "@/img/logo.webp";
 
 export function Nav() {
   const [scrolled, setScrolled] = useState(false);
@@ -21,7 +22,12 @@ export function Nav() {
       ].join(" ")}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8 lg:px-12">
-        <Link to="/" className="flex items-center gap-2 group shrink-0">
+        <Link to="/" className="flex items-center gap-3 group shrink-0">
+          <img
+            src={logoImg}
+            alt="Pher Mobile"
+            className="h-10 w-auto"
+          />
           <span className="font-display text-lg font-bold tracking-tight text-foreground">
             Pher<span className="text-brand-cyan">Mobile</span>
           </span>
