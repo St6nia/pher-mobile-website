@@ -7,7 +7,6 @@ import cafeteria from "@/assets/project-cafeteria.jpg";
 export type Project = {
   img: string;
   title: string;
-  client: string;
   location: string;
   year: string;
   category: string;
@@ -17,42 +16,37 @@ export type Project = {
 export const projects: Project[] = [
   {
     img: escritorio,
-    title: "Sala Teste",
-    client: "Cliente Teste",
+    title: "Escritório Operacional",
     location: "São Paulo, SP",
     year: "2026",
     category: "Corporativo",
   },
   {
     img: coffee,
-    title: "Sala Teste",
-    client: "Cliente Teste",
-    location: "São Paulo, SP",
+    title: "Briefing Café",
+    location: "Mogi das Cruzes, SP",
     year: "2026",
-    category: "Corporativo",
+    category: "Briefing",
   },
   {
     img: salaIndividual,
-    title: "Sala Teste",
-    client: "Cliente Teste",
-    location: "São Paulo, SP",
+    title: "Escritório Individual",
+    location: "Guarulhos, SP",
     year: "2026",
     category: "Corporativo",
   },
   {
     img: meeting,
-    title: "Sala Teste",
-    client: "Cliente Teste",
-    location: "São Paulo, SP",
+    title: "Sala de Reunião",
+    location: "Campinas, SP",
     year: "2026",
     category: "Corporativo",
   },
   {
     img: cafeteria,
-    title: "Sala Teste",
-    client: "Cliente Teste",
-    location: "São Paulo, SP",
+    title: "Copa e Cafeteria",
+    location: "Suzano, SP",
     year: "2026",
-    category: "Corporativo",
+    category: "Copa e Cafeteria",
   },
 ];

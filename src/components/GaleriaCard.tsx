@@ -34,7 +34,7 @@ export function GaleriaCard({ project, onClick }: GaleriaCardProps) {
               {project.title}
             </h3>
             <p className="mt-1 text-[10px] sm:text-xs text-brand-bone/70 truncate">
-              {project.client} · {project.location}
+              {project.client} {project.location}
             </p>
           </div>
         </div>

@@ -37,10 +37,7 @@ export function ProjectCard() {
   const currentProject = projects[currentIndex];
 
   return (
-    <div
-      onMouseEnter={() => setAutoplay(false)}
-      onMouseLeave={() => setAutoplay(true)}
-    >
+    <div onMouseEnter={() => setAutoplay(false)} onMouseLeave={() => setAutoplay(true)}>
       <div className="relative overflow-hidden rounded-lg bg-brand-charcoal aspect-square">
         <motion.img
           key={`img-${currentIndex}`}
@@ -82,7 +79,7 @@ export function ProjectCard() {
                 {currentProject.title}
               </h3>
               <p className="mt-1 text-[10px] sm:text-xs text-brand-bone/70 truncate">
-                {currentProject.client} · {currentProject.location}
+                {currentProject.client} {currentProject.location}
               </p>
             </div>
           </div>
